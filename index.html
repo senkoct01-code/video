@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Loading...</title>
+
+<style>
+body{
+margin:0;
+background:black;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+color:white;
+font-size:40px;
+}
+
+.flash{
+animation:flash 0.15s infinite;
+}
+
+@keyframes flash{
+0%{background:white;color:black;}
+50%{background:black;color:white;}
+100%{background:white;color:black;}
+}
+</style>
+</head>
+
+<body>
+
+<div id="text">Dang tai...</div>
+
+<script>
+// sau 2 giây bắt đầu flash
+setTimeout(()=>{
+document.body.classList.add("flash");
+document.getElementById("text").innerHTML="PHAT HIEN 1 THANG GAY";
+},2000);
+
+// 4 giây sau dừng lại (an toàn hơn)
+setTimeout(()=>{
+document.body.classList.remove("flash");
+},6000);
+</script>
+
+</body>
+</html>
